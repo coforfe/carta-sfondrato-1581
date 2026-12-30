@@ -1,0 +1,45 @@
+{
+ "prueba": 1,
+ "semilla": 20420001,
+ "reserva": "imagen 3 entera, copiada por dos lectores (A y B) que no ven la tabla ni la otra copia",
+ "calibracion_primera_carta": {
+  "signos": 1020,
+  "silabas_que_puntuan": 944,
+  "nota": -2.051,
+  "C": {
+   "media": -3.51,
+   "maximo": -3.062
+  },
+  "V": {
+   "media": -3.27,
+   "maximo": -2.139
+  },
+  "positivo": {
+   "p05": -2.529,
+   "media": -2.427
+  },
+  "umbral": -2.139,
+  "nota_tabla_ajena_sin_cambios": -2.055
+ },
+ "calibracion_primeros_renglones": {
+  "signos": 450,
+  "silabas_que_puntuan": 421,
+  "nota": -2.172,
+  "C": {
+   "media": -3.581,
+   "maximo": -3.136
+  },
+  "V": {
+   "media": -3.353,
+   "maximo": -2.261
+  },
+  "positivo": {
+   "p05": -2.583,
+   "media": -2.424
+  },
+  "umbral": -2.261,
+  "nota_tabla_ajena_sin_cambios": -2.154
+ },
+ "prediccion": "En las dos copias ciegas, por separado, la nota de la tabla v1 supera el umbral: la mejor de 1000 tablas con las consonantes barajadas, la mejor de 1000 con las vocales barajadas y el punto medio entre los controles C y positivo.",
+ "la_refuta": "Que en una de las dos copias la nota sea igual o menor que su umbral."
+}
