@@ -8,7 +8,8 @@
 > - **Both letters are read in full**, except for one sign. 22 words are probable, not certain. [Here is the reading](lectura_cartas_1581.en.md).
 > - **The key is not ours.** It is the table of the Genoa embassy of 1577, reconstructed by **Brice Dudout**. Here 43 code words and a few letters are added, and 7 that he had proposed are confirmed.
 > - **Finding:** the code words of that table are in alphabetical order.
-> - We have found no earlier reading of these letters ([limits](#limits)). **Still needed:** review by an expert.
+> - We have found no earlier reading of these letters ([limits](#limits)).
+> - Notice in Cyphersolver: [5492](https://github.com/dbourdeau/cyphersolver/issues/5492). **Still needed:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) · [Tests](#all-the-tests-in-order) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 

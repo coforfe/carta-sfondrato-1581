@@ -8,7 +8,8 @@
 > - **Las dos cartas se leen enteras**, salvo un signo. 22 palabras son probables, no seguras. [Aquí está la lectura](lectura_cartas_1581.md).
 > - **La clave no es nuestra.** Es la tabla de la embajada de Génova de 1577, que reconstruyó **Brice Dudout**. Aquí se añaden 43 palabras en código y algunas letras, y se confirman 7 que él había propuesto.
 > - **Hallazgo:** las palabras en código de esa tabla van en orden alfabético.
-> - No hemos encontrado ninguna lectura anterior de estas cartas ([límites](#límites)). **Falta** que lo revise una persona experta.
+> - No hemos encontrado ninguna lectura anterior de estas cartas ([límites](#límites)).
+> - Aviso en Cyphersolver: [5492](https://github.com/dbourdeau/cyphersolver/issues/5492). **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 
