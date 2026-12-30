@@ -1,0 +1,18 @@
+(a) valores de Dudout: 48 palabras; pares en orden alfabético: 212 de 244 (86.9%); al azar se espera la mitad; p = 0.000010
+  A 34/36: 38 aca, 52 antes, 55 aqui, 59 armada, 61 armas, 69 bastimentos, 80 compañias, 91 carta, 95 castillo
+  L 25/34: cul ysla, dol entonces, gal esperança, gel estados, gil estados, pal franceses, vil gente, xal hermano, xil gente
+  M 91/105: bam inglaterra, bem ingleses, com ysla, hom marques, pam nuestro, pum municiones, quam muy, quim nada, sam necessidad, som luego, tem nueva, vem navios, yim orden, yum otro, zom para
+  S 1/3: ja duque, po despues, quat dicha
+  X 61/66: 7x persona, 39x puerto, 45x quantidad, 73x roma, 89x servicio, 94x socorro, 108x su magestad, 109x su alteza, 123x trato, 133x verdad, 145x V.Md, 1008x successos
+
+(b) segundo lector, solo por el sentido: 38 palabras; pares en orden alfabético: 158 de 178 (88.8%); al azar se espera la mitad; p = 0.000010
+  A 6/6: 42 agora, 62 assí, 65 aviso, 67 aunque
+  L 3/3: gul exército, pel Francia, sol gran
+  M 25/28: cum Italia, hum más, Jam nuestro, Lum mismo, pam mucho, quem Nápoles, Zim papa, zum para que
+  S 15/21: bi christiandad, de como, ga opinión, gu certeza, Lo cosa, ri Dios, te duque de Saboya
+  X 109/120: 6x pero, 12x platica, 13x poder, 21x porque, 41x qual, 42x importancia, 47x quien, 50x paz, 51x razón, 66x rey, 68x reyno, 87x señor, 92x siempre, 113x tambien, 143x voluntad, 148x vuestra señoria
+
+(c) hipótesis de Dudout para 1582: 11 palabras; pares en orden alfabético: 15 de 15 (100.0%); al azar se espera la mitad; p = 0.000300
+  L 6/6: bul embaxador, pel Francia, xol hijo, xul hombre
+  M 3/3: cam intencion, hum mas, sem negocio
+  X 6/6: 40x punto, 41x qual, 118x tiempo, 143x voluntad

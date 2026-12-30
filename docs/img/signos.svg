@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="11+ ga, 24.^ ten, 41x qual, ril gente, 4 (2) -">
+<rect width="900" height="260" rx="10" fill="#fbf7ee"/>
+<g text-anchor="middle">
+<text x="95" y="112" font-size="54" fill="#1f3a5f">11</text>
+<path d="M125 98 h22 M136 87 v22" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="95" y="160" font-size="16" fill="#1f3a5f">11 = g</text>
+<text x="95" y="182" font-size="16" fill="#b3541e">cruz = a</text>
+<text x="95" y="230" font-size="32" fill="#111">ga</text>
+<text x="273" y="112" font-size="54" fill="#1f3a5f">24</text>
+<circle cx="309" cy="107" r="4.5" fill="#b3541e"/>
+<path d="M263 60 L273 46 L283 60" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="273" y="160" font-size="16" fill="#1f3a5f">24 = t · punto = e</text>
+<text x="273" y="182" font-size="16" fill="#b3541e">ángulo encima = n</text>
+<text x="273" y="230" font-size="32" fill="#111">ten</text>
+<text x="451" y="112" font-size="54" fill="#1f3a5f">41</text>
+<path d="M425 56 h52 M451 44 v24" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="451" y="160" font-size="16" fill="#1f3a5f">número con cruz</text>
+<text x="451" y="182" font-size="16" fill="#b3541e">= palabra entera</text>
+<text x="451" y="230" font-size="32" fill="#111">qual</text>
+<text x="629" y="112" font-size="54" fill="#1f3a5f">ril</text>
+<text x="629" y="160" font-size="16" fill="#1f3a5f">sílaba + l</text>
+<text x="629" y="182" font-size="16" fill="#b3541e">= palabra entera</text>
+<text x="629" y="230" font-size="32" fill="#111">gente</text>
+<text x="807" y="112" font-size="54" fill="#1f3a5f">4</text>
+<text x="807" y="62" font-size="26" fill="#b3541e">2</text>
+<text x="807" y="160" font-size="16" fill="#1f3a5f">un 2 pequeño encima</text>
+<text x="807" y="182" font-size="16" fill="#b3541e">= signo anulado</text>
+<text x="807" y="230" font-size="32" fill="#111">—</text>
+</g></svg>

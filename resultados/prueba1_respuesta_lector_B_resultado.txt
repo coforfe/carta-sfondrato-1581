@@ -1,0 +1,86 @@
+{
+ "signos": 509,
+ "silabas_que_puntuan": 426,
+ "nota": -2.033,
+ "C": {
+  "media": -3.413,
+  "maximo": -2.934
+ },
+ "V": {
+  "media": -3.216,
+  "maximo": -2.121
+ },
+ "positivo": {
+  "p05": -2.599,
+  "media": -2.444
+ },
+ "umbral": -2.121,
+ "nota_tabla_ajena_sin_cambios": -2.076
+}
+resultado: SÍ
+
+trozos leídos:
+elcaqudalde
+de
+quehauriamenester
+passartanlargouiaieitandificultosonoteniendoun
+quelosllaueileofrescalos
+ifauor
+sustentodel
+oel
+alterado
+fresciendoleslo
+delo
+bendito
+estamostanassegurados
+es
+deun
+tansantoitanamigodela
+dela
+ideun
+tanlealitanbien
+do
+esta
+dela
+delos
+creoqueeslaque
+fueiseraiquesi
+tuuierenlamiraaalgunainquietudseradallaalosmasuezinosidondetuuieren
+quehandetenerfauoriaiuda
+elsustentodesu
+i
+meparesceque
+recatadohauriadeestari
+temeroso
+riael
+puestodaslaspuñadasprocurariamosquenofuesendentrodeste
+iesperoen
+fauorescerialaiusticiadel
+lohahecho
+lade
+sobrelamateriaque
+meescriuioiosoidela
+que
+tieneconoscidoiesperoen
+mealumbraraanoproponera
+dequeionotengaentera
+i
+ielquelapodriadara
+seriaelquea
+dizequeleestaria
+aquel
+puesen
+podriaser
+ensuprouechoidesumanoalasuia
+tanimportantedar
+a
+dellopuesestei
+quiera
+quefuesedemas
+sepodriafiari
+nosabriaioqueaconseiara
+silehablasenenellonoembargantequenodexaredeembiarel
+de
+a
+de
+aguardareloquefuereseruidoembiarmeamandar

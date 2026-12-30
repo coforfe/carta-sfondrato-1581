@@ -1,0 +1,86 @@
+# Lectura por palabras, v1 (2026-12-30). Un renglón por renglón del original; «-» al final: la palabra sigue en el siguiente.
+# Sin marca: segura. {llaves}: probable o dudosa. ‹signo›: no leído. (signo²): anulado por el secretario, no se lee. Ortografía de las sílabas (rr, ss, v por u).
+1.01 Anoche preguntando yo al {duque de Savoya} si sabia algo
+1.02 del duque de Vmena y si hera verdad que el concierto con
+1.03 la Degiera se enturviase porque ayer vn cavallero
+1.04 me dixo que este tornava a rromper con Vmena dixo-
+1.05 me que Vmena todavia esta con la gente en punto la
+1.06 que yo escrivi ayer a V.S. y los 1200 suyços y que se
+1.07 entiende que el tiene grandissima gana de entrar en Yta-
+1.08 lia y particularmente yr al reyno de Napoles que es an-
+1.09 tigua prevencion desta casa y que tambien podria ser que
+1.10 se detenga armado para enfrenar a Lanson en caso que
+1.11 este bolviesse su exercito contra el Rey su hermano
+1.12 pues se sabe muy cierto que estan muy rrecelosos
+1.13 el vno del otro
+1.14 acerca de lo de la Degiera rrespondiome que de rrotura
+1.15 no sabe nada mas si bien que vn hombre suyo poco ha
+1.16 ha estado ay en Milan y hablado con ministros
+1.17 principales yo dixe que no sabia nada {dello} y que no
+1.18 lo creya tampoco y sonrriendose el de falso pensan-
+1.19 do que yo tambien hablase de falso dixele que su magestad no favo-
+1.20 resce vgonotes pero que si yo tuviera voto (4²) ago-
+1.21 ra le aconsejara que para assegurar Ytalia de {armadas} de
+1.22 franceses ayudase a la Degiera lo qual fuera tambien a mi
+1.23 parescer muy a proposito para la seguridad su-
+1.24 ya del {duque de Savoya} por lo qual el mismo le devria ayudar rreplicome
+1.25 que el no entraria en esto pero que bien holgaria que otro
+1.26 le ayudasse antes que haviendole poco ha dicho vn cava-
+1.27 llero vgonote cosa de la Degiera el qual trata aqui mucho
+1.28 y fue muy bien quisto y (11+²) pagado del duque que este en
+1.29 el cielo para que le entretuviese a la Degiera que si
+1.30 a este se diesen agora 60 mil escudos tendria viva
+1.31 la guerra en Francia 10 meses el ha rrespondido a este cava-
+1.32 llero que yo muy bien conosco que hiziera muy bien
+2.01 en hablar conmigo y que pensava que vendria he que-
+2.02 rido avisar dello luego a V.S. para que se sirva de considerar
+2.03 este punto muy bien y mandarme a mi lo que he de rres-
+2.04 ponder en caso que este me venga a hablar y protestan-
+2.05 do que lo que voy a dezir es encaminado a la honrra de Di-
+2.06 os aunque tuviese alguna aparencia del contrario me pa-
+2.07 resce pues que con tan poca suma de dinero y con tanta
+2.08 satisfacion del {duque de Savoya} si podriamos por muchos meses a-
+2.09 ssegurar en Ytalia de franceses de los quales agora estan
+2.10 muy bien armados en el Delfinado se ha de estar con mucho
+2.11 cuydado muy acertado seria este gasto sabe-
+2.12 mos que su magestad se contentava que se entretuviese Anselmo
+2.13 aprovandolo el {duque de Savoya} mucho mas se havra de contentar
+2.14 agora que se entretenga la Degiera aprovandolo el duque
+2.15 y rresultando dello a su magestad tan grande fruto como es asse-
+2.16 gurar Ytalia y los estados que en ella tiene por muchos me-
+2.17 ses de franceses y si el duque entrasse por fiador que la
+2.18 Degiera servira lealmente no dudo que este lo {hara}
+2.19 muy enteramente porque sirve en ello tambien a sus passi-
+2.20 ones estare aguardando con estremo desseo respuesta
+2.21 de V.S. y si viniese correo con ella tendria lo por
+2.22 acertado su magestad esta agora tan ocupado que si le
+2.23 quitasemos la pesadumbre {qual} le podria cargar en-
+2.24 tiendo que le hariamos muy señalado servicio
+2.25 en avisarme tan particularmente
+2.26 lo que entiende y de la platica que passo con su alteza el qual discurre con mucha
+2.27 agudeza y entendimiento pero en algunas cosas del coloquio que passo
+2.28 si bien nos ha de obligar a todo {cuydado} y rrecato los viejos y que
+2.29 las ‹Tal› tenemos no ygnoramos lo que ha menester vn exercito para
+2.30 {poder} tener la mira a la vieja pretension que dizen de {Napoles} y
+3.01 el caudal de gente de guerra que havria menester para passar tan largo via-
+3.02 je y tan dificultoso no teniendo vn Papa que los {llame} y le o-
+3.03 fresca los {mantenimientos} y favor para sustento del exercito o el mismo reyno alterado
+3.04 ofresciendoles lo mismo de lo qual bendito nuestro señor estamos tan assegu-
+3.05 rados como es rrazon de vn Papa tan santo y tan amigo de la {quietud} de la {christiandad} y de
+3.06 vn reyno tan leal y tan bien governado como {agora} esta (4²) de la voluntad de los señores
+3.07 franceses creo que es la que siempre fue y sera y que si {agora} tuvieren la mira
+3.08 a alguna ynquietud sera dalla a los mas vezinos y donde tuvie-
+3.09 ren {confiança} que han de tener favor y ayuda para el sustento de su exercito y assi
+3.10 me paresce que quien mas recatado havria de estar y mas temeroso
+3.11 seria el señor duque pues todas las puñadas procurariamos que no fue-
+3.12 sen dentro deste estado y espero en Dios favoresceria la justicia del Rey
+3.13 nuestro señor como siempre lo ha hecho (33²) en la demas platica sobre la materia
+3.14 que V.S. me escrivio yo soy de la {condicion} que V.S. tiene conoscido y espero
+3.15 en Dios me alumbrara a no proponer a su magestad cosas de que yo no tenga entera {confiança}
+3.16 y {satisfacion} y el que la podria dar a su magestad seria el que a V.S. dize que le esta-
+3.17 ria (24+²^) tambien aquel negocio pues en {effecto} ninguna cosa podria ser mas en su pro-
+3.18 vecho y de su mano a la suya como cosa tan ymportante dar aviso a su magestad dello
+3.19 pues este y qualquiera cosa que fuese de mas qualidad se podria fiar y assi no
+3.20 sabria yo que aconsejar a V.S. si le hablasen en ello no embargan-
+3.21 te que no dexare de embiar el aviso de V.S. a su magestad de quien aguardare lo
+3.22 que fuere servido embiarme a mandar
