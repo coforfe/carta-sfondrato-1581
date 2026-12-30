@@ -132,11 +132,11 @@ Some consonants are also written as letters: d, s, t, v, y, z.
 <!-- codigos -->
 | Series | Words, in the order of the table |
 |:---:|:---|
-| Plain numbers | 42 **agora** ?, 55 **aqui**, 60 **armadas** ?, 62 **assi** ·, 65 **aviso** ·, 67 **aunque** · |
-| Numbers with a cross above | 6 **pero** ·, 12 **platica** ·, 13 **poder** ?, 21 **porque** ·, 41 **qual** °, 42 **qualidad** ·, 47 **quien** ·, 50 **quietud** ?, 51 **rrazon** ·, 66 **Rey** ·, 68 **reyno** ·, 76 **satisfacion** ?, 87 **señor** ·, 89 **servicio**, 92 **siempre** ·, 108 **su magestad**, 109 **su alteza**, 113 **tambien** ·, 143 **voluntad** °, 148 **V.S.** · |
-| Syllables | bi **christiandad** ?, de **como** ·, ga **condicion** ?, gu **confiança** ?, Lo **cosa** ·, mo **cuydado** ?, qua **dicho** ·, ri **Dios** ·, Ta **duque**, te **duque de Savoya** ? |
-| Syllable + l | bel **effecto** ?, gil **estado**, gul **exercito** ·, pal **frances**, pel **Francia** °, ril **gente**, Sel **govern** ·, sol **grande** ·, Tal **not read**, til **guerra** ·, xul **hombre** ° |
-| Syllable + m | cum **Ytalia** ·, fom **luego** ·, hem **mantenimiento** ?, hum **mas** °, Lum **mismo** ·, pam **mucho** °, quam **muy**, quem **Napoles** ?, Sem **negocio** °, som **ninguno** ·, Tam **nuestro** ·, yum **otro**, Zim **Papa** ·, zom **para**, zum **para que** · |
+| Plain numbers | 42 **agora** ?, 55 **aqui**, 60 **armadas** ?, 62 **assi** ·, 65 **aviso** ·, 67 **aunque** · |
+| Numbers with a cross above | 6 **pero** ·, 12 **platica** ·, 13 **poder** ?, 21 **porque** ·, 41 **qual** °, 42 **qualidad** ·, 47 **quien** ·, 50 **quietud** ?, 51 **rrazon** ·, 66 **Rey** ·, 68 **reyno** ·, 76 **satisfacion** ?, 87 **señor** ·, 89 **servicio**, 92 **siempre** ·, 108 **su magestad**, 109 **su alteza**, 113 **tambien** ·, 143 **voluntad** °, 148 **V.S.** · |
+| Syllables | bi **christiandad** ?, de **como** ·, ga **condicion** ?, gu **confiança** ?, Lo **cosa** ·, mo **cuydado** ?, qua **dicho** ·, ri **Dios** ·, Ta **duque**, te **duque de Savoya** ? |
+| Syllable + l | bel **effecto** ?, gil **estado**, gul **exercito** ·, pal **frances**, pel **Francia** °, ril **gente**, Sel **govern** ·, sol **grande** ·, Tal **not read**, til **guerra** ·, xul **hombre** ° |
+| Syllable + m | cum **Ytalia** ·, fom **luego** ·, hem **mantenimiento** ?, hum **mas** °, Lum **mismo** ·, pam **mucho** °, quam **muy**, quem **Napoles** ?, Sem **negocio** °, som **ninguno** ·, Tam **nuestro** ·, yum **otro**, Zim **Papa** ·, zom **para**, zum **para que** · |
 <!-- /codigos -->
 
 With a cross after it, the feminine (pam+, mucha); with a bar above, the plural. "Ril" is Dudout's "vil": both copyists saw an r.

@@ -19,7 +19,7 @@ def serie(g):
     if re.fullmatch(r"\d+", g): return "A"
     if g.endswith("x"): return "X"
     return {"l": "L", "m": "M"}.get(g[-1], "S")
-MARCA = {"D": "", "H": " °", "S": " ·", "P": " ?", "N": ""}
+MARCA = {"D": "", "H": "\u00a0°", "S": "\u00a0·", "P": "\u00a0?", "N": ""}  # espacio que no se parte
 def celda(g):
     v, k = T.CODIGO[g]; n = g[:-1] if g.endswith("x") else g
     if n == "zim": return None
